@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Course</title>
+</head>
+<style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body{
+            font-family: Arial, sans-serif;
+            background: #fff8fc;
+            color: #222;
+        }
+        .logo{
+            display: flex;
+            justify-content: space-between;
+            align-items: left;
+            background-color: #1a85ff;
+            padding: 10px 20px;
+            color: #fff;
+        }
+        img{
+            width: 200px;
+            height: auto;
+            }
+        nav{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: #1a85ff;
+            padding: 5px 10px;
+        }
+        nav ul{
+            display: flex;
+            list-style: none;
+        }
+        nav ul li{
+            margin-left: 10px;
+            display:flex
+        }
+        nav ul li a{
+            text-decoration: none;
+            color: #fff;
+        }
+        nav ul li a:hover,
+        nav ul li a.active{
+            color: #ffda48;
+            text-shadow: 0 0 10px #ffcc00;
+        }
+        .page{
+            max-width: 500px;
+            margin: 40px auto;
+            padding: 30px;
+            background: rgb(82, 163, 255);
+            border-radius: 10px;
+            text-align: center;
+            box-shadow: 0 0 12px #999;
+        }
+        .page p{
+            margin-bottom: 15px;
+        }
+        form{
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            margin-top: 20px;
+        }
+        input,
+        textarea{
+            padding: 12px;
+            border: 1px solid #777;
+            border-radius: 5px;
+            font-size: 15px;
+        }
+        textarea{
+            min-height: 120px;
+            resize: vertical;
+        }
+        #btn{
+            background-color: red;
+            color: white;
+            width: 80px;
+            height: 30px;
+        }
+        #btn1{
+            background-color: green;
+            color: white;
+            width: 80px;
+            height: 30px;
+        }
+    </style>
+</head>
+<body>
+    <nav class="logo">
+        <img src="/id_2453475_name_Sang_Rithy_Midterm/Img/PUC-logo.png" sizes="10px"    alt="">
+        <ul>
+            <li><a href="index.html" >Home</a></li>
+            <li><a href="courses.html">Courses</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a class = "active" href="register.html">Register</a></li>
+            <li><a href="table.html">Table</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+    <section class="page">
+        <h1>Register</h1>
+        <p>Fill out the form below to register for our courses.</p>
+    <form>
+        <input type="text" placeholder="Full name">
+        <input type="email" placeholder="Your email">
+        <input type="password" placeholder="Password">
+        <input type="password" placeholder="Confirm Password">
+        <textarea placeholder="Address"></textarea>
+        <select style="padding: 10px; border-radius: 5px; border: 1px solid #777; font-size: 15px;">
+            <option value="course1">Python Programming</option>
+            <option value="course2">Database Management System</option>
+            <option value="course3">Multi Media and Web Design</option>
+            <option value="course1">Data Structure And Algorithms</option>
+            <option value="course2">Network Administration</option>
+            <option value="course3">C Programming</option>
+        </select>
+        <h3 >Gender:
+            <input type="radio" name="gander" checked> Male
+            <input type="radio" name="gander"> Female
+        </h3>
+        <label>
+            <input type="checkbox" id="terms" required>
+            I agree to the terms and conditions
+        </label>
+        <h3>
+            <button type="reset" id="btn">Reset</button>
+            <button type="submit"  id="btn1">Submit</button>
+        </h3>
+    </form>
+    </section>
+</body>
+</html>

@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact</title>
+</head>
+<style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body{
+            font-family: Arial, sans-serif;
+            background: #fff8fc;
+            color: #222;
+        }
+        .logo{
+            display: flex;
+            justify-content: space-between;
+            align-items: left;
+            background-color: #1a85ff;
+            padding: 10px 20px;
+            color: #fff;
+        }
+        img{
+            width: 200px;
+            height: auto;
+            }
+        nav{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: #1a85ff;
+            padding: 5px 10px;
+        }
+        nav ul{
+            display: flex;
+            list-style: none;
+        }
+        nav ul li{
+            margin-left: 10px;
+            display:flex
+        }
+        nav ul li a{
+            text-decoration: none;
+            color: #fff;
+        }
+        nav ul li a:hover,
+        nav ul li a.active{
+            color: #ffda48;
+            text-shadow: 0 0 10px #ffcc00;
+        }
+        table{
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 30px;
+        }
+        th, td{
+            border: 1px solid #ddd;
+            padding: 8px;
+        }
+        th{
+            background-color: #1a85ff;
+            color: #fff;
+        }
+        tr:nth-child(even){
+            background-color: #f2f2f2;
+        }
+        h2{
+            text-align: center;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+    <nav class="logo">
+        <img src="/id_2453475_name_Sang_Rithy_Midterm/Img/PUC-logo.png" sizes="10px"    alt="">
+        <ul>
+            <li><a href="index.html" >Home</a></li>
+            <li><a href="courses.html">Courses</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="register.html">Register</a></li>
+            <li><a class = "active" href="table.html">Table</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+    <div>
+        <h2>Student Information</h2>
+    </div>
+    <table>
+        <tr>
+            <th>ID</th>
+            <th>Student Name</th>
+            <th>HTML</th>
+            <th>CSS</th>
+            <th>Total</th>
+            <th>Grade</th>
+        </tr>
+        <tr>
+            <td>123456</td>
+            <td>Rithy</td>
+            <td>90</td>
+            <td>95</td>
+            <td>185</td>
+            <td>A</td>
+        </tr>
+        <tr>
+            <td>789012</td>
+            <td>Marry</td>
+            <td>85</td>
+            <td>80</td>
+            <td>165</td>
+            <td>B</td>
+        </tr>
+        <tr>
+            <td>345678</td>
+            <td>David</td>
+            <td>75</td>
+            <td>70</td>
+            <td>145</td>
+            <td>C</td>
+        </tr>
+        <tr>
+            <td>901234</td>
+            <td>linda</td>
+            <td>95</td>
+            <td>90</td>
+            <td>185</td>
+            <td>A</td>
+        </tr>
+        <tr>
+            <td>567890</td>
+            <td>John</td>
+            <td>80</td>
+            <td>85</td>
+            <td>165</td>
+            <td>B</td>
+        </tr>
+    </table>
+</body>
+</html>

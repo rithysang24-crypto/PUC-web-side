@@ -1,0 +1,183 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Course</title>
+</head>
+<style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body{
+            font-family: Arial, sans-serif;
+            background: #fff8fc;
+            color: #222;
+        }
+        .logo{
+            display: flex;
+            justify-content: space-between;
+            align-items: left;
+            background-color: #1a85ff;
+            padding: 10px 20px;
+            color: #fff;
+        }
+        img{
+            width: 200px;
+            height: auto;
+            }
+        nav{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: #1a85ff;
+            padding: 5px 10px;
+        }
+        nav ul{
+            display: flex;
+            list-style: none;
+        }
+        nav ul li{
+            margin-left: 10px;
+            display:flex
+        }
+        nav ul li a{
+            text-decoration: none;
+            color: #fff;
+        }
+        nav ul li a:hover,
+        nav ul li a.active{
+            color: #ffda48;
+            text-shadow: 0 0 10px #ffcc00;
+        }
+        .main_card{
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            justify-items: center;
+            width: 100%;
+            gap: 20px;
+            padding: 20px;
+        }
+        .card{
+            display: grid;
+            grid-template-rows: auto 1fr auto;
+            align-items: center;
+            width: 100%;
+            max-width: 300px;
+            background-color: rgb(255, 255, 255);
+            text-align: center;
+            border: 1px solid;
+            border-radius: 10px;
+            overflow: hidden;
+            color: #000000;
+            box-shadow: 0 0 15px;
+            padding: 10px;
+            margin-bottom: 30px;
+        }
+        .card:hover{
+            color: burlywood;
+            box-shadow: 0 0 15px;
+        }
+        .card img{
+            width: 100%;
+            height: auto;
+            align-items: center;
+            object-fit: cover;
+            border: 1px solid;
+            transition: transform 0.3s ease;
+            border-radius: 10px;
+        }
+        .card:hover img{
+            transform: scale(1.05);
+        }
+        .card h3{
+            margin: 10px;
+            font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        }
+        .card p{
+            margin-bottom: 10px;
+        }
+        button{
+            padding: 8px 25px;
+            border: none;
+            color: white;
+            font-size: 15px;
+            cursor: pointer;
+            border-radius: 5px;
+            background-color: #386bf8;
+        }
+        button:hover{
+            background: goldenrod;
+            transition: transform 0.3s ease;
+            transform: scale(1.1);
+        }
+        h1{
+            text-align: center;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+    <nav class="logo">
+        <img src="/id_2453475_name_Sang_Rithy_Midterm/Img/PUC-logo.png" sizes="10px"    alt="">
+        <ul>
+            <li><a href="index.html" >Home</a></li>
+            <li><a class = "active" href="courses.html">Courses</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="register.html">Register</a></li>
+            <li><a href="table.html">Table</a></li> 
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+    <div>
+        <h1>Our Courses</h1>
+    </div>
+    <div class="main_card">
+        <div class="card">
+            <img src="/id_2453475_name_Sang_Rithy_Midterm/Img/database-logo.avif" alt="Card Image">
+            <h3>Database Management Systems</h3>
+            <p>Master the fundamentals of SQL, relational database design, and efficient data storage management.</p>
+            <p>Price: $79.80</p>
+            <a href="register.html"><button>Enroll Now</button></a>
+        </div>
+        <div class="card">
+            <img src="/id_2453475_name_Sang_Rithy_Midterm/Img/web-design.avif" alt="Card Image">
+            <h3>Multi Media and Web Design</h3>
+            <p>Learn to build visually stunning, responsive websites combining modern layout principles with multimedia elements.</p>
+            <p>Price: $89.99</p>
+            <a href="register.html"><button>Enroll Now</button></a>
+        </div>
+        <div class="card">
+            <img src="/id_2453475_name_Sang_Rithy_Midterm/Img/python-logo.jpeg" alt="Card Image">
+            <h3>Python Programming</h3>
+            <p>Learn the basics of Python programming, including variables, functions, and data structures.</p>
+            <p>Price: $99.99</p>
+            <a href="register.html"><button>Enroll Now</button></a>
+        </div>
+        <div class="card">
+            <img src="/id_2453475_name_Sang_Rithy_Midterm/Img/network-admin-logo.webp" alt="Card Image">
+            <h3>Network Administration</h3>
+            <p>Master the principles of network configuration, troubleshooting, and security management.</p>
+            <p>Price: $79.80</p>
+            <a href="register.html"><button>Enroll Now</button></a>
+        </div>
+        <div class="card">
+            <img src="/id_2453475_name_Sang_Rithy_Midterm/Img/DSAA-logo.webp" alt="Card Image">
+            <h3>Data Structure And Algorithms</h3>
+            <p>Master the fundamentals of data structures and algorithms, essential for efficient problem-solving and software development.</p>
+            <p>Price: $89.99</p>
+            <a href="register.html"><button>Enroll Now</button></a>
+        </div>
+        <div class="card">
+            <img src="/id_2453475_name_Sang_Rithy_Midterm/Img/c-programming-logo.webp" alt="Card Image">
+            <h3>C Programming</h3>
+            <p>Learn the fundamentals of C programming, including pointers, memory management, and system-level programming.</p>
+            <p>Price: $69.99</p>
+            <a href="register.html"><button>Enroll Now</button></a>
+        </div>
+    </div>
+    
+</body>
+</html>

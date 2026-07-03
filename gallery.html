@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery</title>
+</head>
+<style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body{
+            font-family: Arial, sans-serif;
+            background: #fff8fc;
+            color: #222;
+        }
+        .logo{
+            display: flex;
+            justify-content: space-between;
+            align-items: left;
+            background-color: #1a85ff;
+            padding: 10px 20px;
+            color: #fff;
+        }
+        img{
+            width: 200px;
+            height: auto;
+            }
+        nav{
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background-color: #1a85ff;
+            padding: 5px 10px;
+        }
+        nav ul{
+            display: flex;
+            list-style: none;
+        }
+        nav ul li{
+            margin-left: 10px;
+            display:flex
+        }
+        nav ul li a{
+            text-decoration: none;
+            color: #fff;
+        }
+        nav ul li a:hover,
+        nav ul li a.active{
+            color: #ffda48;
+            text-shadow: 0 0 10px #ffcc00;
+        }
+        .main_card{
+            display: grid;
+            grid-template-columns: repeat(4, 1fr);
+            justify-items: center;
+            width: 100%;
+            gap: 20px;
+            padding: 20px;
+        }
+        .card{
+            display: grid;
+            grid-template-rows: auto 1fr auto;
+            align-items: center;
+            width: 100%;
+            max-width: 500px;
+            background-color: rgb(255, 255, 255);
+            text-align: center;
+            border: 1px solid;
+            border-radius: 10px;
+            overflow: hidden;
+            color: #000000;
+            box-shadow: 0 0 15px;
+            padding: 25px;
+            margin-bottom: 30px;
+        }
+        .card:hover{
+            color: burlywood;
+            box-shadow: 0 0 15px;
+        }
+        .card img{
+            width: 100%;
+            height: auto;
+            align-items: center;
+            object-fit: cover;
+            border: 1px solid;
+            transition: transform 0.3s ease;
+            border-radius: 10px;
+            padding: 5px;
+        }
+        .card:hover img{
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+<body>
+    <nav class="logo">
+        <img src="/id_2453475_name_Sang_Rithy_Midterm/Img/PUC-logo.png" sizes="10px"    alt="">
+        <ul>
+            <li><a href="index.html" >Home</a></li>
+            <li><a href="courses.html">Courses</a></li>
+            <li><a class = "active" href="gallery.html">Gallery</a></li>
+            <li><a href="register.html">Register</a></li>
+            <li><a href="table.html">Table</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+    <div class="main_card">
+            <img class="card" src="/id_2453475_name_Sang_Rithy_Midterm/Img/1.jpg" alt="Card Image">
+            <img class="card" src="/id_2453475_name_Sang_Rithy_Midterm/Img/2.jpg" alt="Card Image">
+            <img class="card" src="/id_2453475_name_Sang_Rithy_Midterm/Img/3.jpg" alt="Card Image">
+            <img class="card" src="/id_2453475_name_Sang_Rithy_Midterm/Img/4.jpg" alt="Card Image">
+            <img class="card" src="/id_2453475_name_Sang_Rithy_Midterm/Img/5.jpg" alt="Card Image">
+            <img class="card" src="/id_2453475_name_Sang_Rithy_Midterm/Img/6.jpg" alt="Card Image">
+            <img class="card" src="/id_2453475_name_Sang_Rithy_Midterm/Img/7.jpg" alt="Card Image">
+            <img class="card" src="/id_2453475_name_Sang_Rithy_Midterm/Img/8.jpg" alt="Card Image">
+            <img class="card" src="/id_2453475_name_Sang_Rithy_Midterm/Img/9.jpg" alt="Card Image">
+            <img class="card" src="/id_2453475_name_Sang_Rithy_Midterm/Img/10.jpg" alt="Card Image">
+            <img class="card" src="/id_2453475_name_Sang_Rithy_Midterm/Img/11.jpg" alt="Card Image">
+            <img class="card" src="/id_2453475_name_Sang_Rithy_Midterm/Img/12.jpg" alt="Card Image">
+
+    </div>
+</body>
+</html>
